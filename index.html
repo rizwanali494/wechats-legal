@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wechats Privacy and Terms</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, plain, formal legal page for a small chat app.
+   IDEA: the app's own help screen, printed: indigo brand band, then clean readable text.
+   PICTURE: the Wechats logo (two bubbles + spark) large in the header band.
+   COLOUR and TYPE: indigo #5B4CE0 band, white page, ink text; Inter in four sizes.
+   LAYOUT: header band, one row of section links, one 70ch text column. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121218);--ink:light-dark(#111114,#ECECF2);--sub:light-dark(#5C5C66,#A6A6B2);--line:light-dark(#ECECF0,#2A2A34);--soft:light-dark(#EEEDFC,#22203A);--acc:#5B4CE0;--accText:light-dark(#4335C9,#B9B0F7)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+a{color:var(--accText)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:#5B4CE0;color:#fff;padding:clamp(36px,6vw,72px) max(5vw,16px)}
+.hero .in{max-width:1000px;margin:0 auto;display:flex;align-items:center;gap:clamp(20px,4vw,48px);flex-wrap:wrap}
+.hero svg{width:clamp(96px,16vw,148px);height:auto;flex:none;border-radius:30%;box-shadow:0 18px 40px rgba(20,10,80,.35)}
+.hero h1{margin:0;font-size:clamp(32px,5vw,48px);line-height:1.05;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+.hero p{margin:10px 0 0;font-size:17px;color:#E4E1FB;max-width:52ch}
+.nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .in{max-width:1000px;margin:0 auto;padding:0 max(5vw,16px);display:flex;gap:6px;overflow-x:auto}
+.nav a{flex:none;padding:14px 12px;font-weight:600;font-size:15px;text-decoration:none;color:var(--sub);border-bottom:2px solid transparent;min-height:44px}
+.nav a:hover,.nav a:focus-visible{color:var(--accText);border-color:var(--acc);outline:none}
+@media(max-width:900px){.nav{position:static}}
+</style>
+<header class="hero">
+<div class="in">
+<svg viewBox="0 0 120 120" role="img" aria-label="Wechats logo">
+<rect width="120" height="120" fill="#5B4CE0"/>
+<path d="M30 30h34a12 12 0 0 1 12 12v14a12 12 0 0 1-12 12H44l-12 9 2-10a12 12 0 0 1-16-11V42a12 12 0 0 1 12-12z" fill="#B9B0F7"/>
+<path d="M56 50h36a12 12 0 0 1 12 12v16a12 12 0 0 1-8 11.3l2 11.7-13-10H56a12 12 0 0 1-12-12V62a12 12 0 0 1 12-12z" fill="#fff"/>
+<path d="M74 59c1.6 7.6 4.4 10.4 12 12-7.6 1.6-10.4 4.4-12 12-1.6-7.6-4.4-10.4-12-12 7.6-1.6 10.4-4.4 12-12z" fill="#5B4CE0"/>
+</svg>
+<div>
+<h1>Wechats privacy, terms and support</h1>
+<p>How Wechats handles your data, the rules for using it, and how to reach us. Last updated 5 December 2026.</p>
+</div>
+</div>
+</header>
+<nav class="nav" aria-label="Sections"><div class="in">
+<a href="#privacy">Privacy policy</a><a href="#terms">Terms of use</a><a href="#support">Support</a>
+</div></nav>
+
+<style>
+main{max-width:1000px;margin:0 auto;padding:clamp(28px,4vw,56px) max(5vw,16px) 64px}
+section{max-width:70ch;padding-bottom:40px;margin-bottom:40px;border-bottom:1px solid var(--line)}
+section:last-child{border-bottom:0}
+h2{font-size:clamp(28px,4vw,36px);line-height:1.1;margin:0 0 6px;letter-spacing:-.015em;font-weight:800}
+h3{font-size:19px;margin:28px 0 6px;font-weight:700}
+.lead{color:var(--sub);margin:0 0 8px}
+ul{padding-left:1.2em;margin:8px 0}li{margin:6px 0}
+.box{background:var(--soft);border-radius:16px;padding:18px 20px;margin:18px 0}
+.box strong{color:var(--accText)}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--sub);font-weight:600}
+.mail{font-weight:700;font-size:20px;word-break:break-all}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--sub)}.stack td:empty{display:none}}
+</style>
+<main>
+<section id="privacy">
+<h2>Privacy policy</h2>
+<p class="lead">Wechats is a chat app made by Innova8 LLC ("we", "us"). This policy explains what we collect, why, and who we share it with.</p>
+<div class="box"><strong>The short version.</strong> We collect only what the app needs to work. We don't show ads, we don't track you across other apps, and we don't sell your data. AI features are off until you turn them on, and only then are chat messages sent to OpenAI to create AI answers.</div>
+
+<h3>What we collect</h3>
+<table class="stack">
+<thead><tr><th>Data</th><th>Why we use it</th></tr></thead>
+<tbody>
+<tr><td>Username and password</td><td>To create your account and let you log in. Your password is stored only as a secure hash.</td></tr>
+<tr><td>Display name and profile photo (optional)</td><td>So the people you chat with can recognise you.</td></tr>
+<tr><td>Messages you send and receive</td><td>To deliver your messages and show your chat history.</td></tr>
+<tr><td>Delivery and read times</td><td>To show sent, delivered and seen ticks.</td></tr>
+<tr><td>Blocks and reports</td><td>To keep blocked people away from you and to review reported content.</td></tr>
+<tr><td>Questions you ask Wechats AI</td><td>To answer them. Ask AI conversations are not saved on our servers after the answer is returned.</td></tr>
+</tbody>
+</table>
+<p>We don't collect your phone number, email address, contacts, location, or advertising identifiers. Wechats has no ads and no third-party analytics.</p>
+
+<h3>Wechats AI and OpenAI</h3>
+<p>Wechats AI (suggested replies, plan cards, "Ask AI" and chat summaries) uses OpenAI, a third-party AI service. These features stay off until you tap <b>Turn on AI</b> in the app. When they are on and an AI feature runs, we send OpenAI:</p>
+<ul>
+<li>for suggested replies and plan cards: the recent messages of the chat you have open;</li>
+<li>for Ask AI and chat summaries: your question and the recent messages of the chats needed to answer it;</li>
+<li>the display names and usernames of the people in those messages.</li>
+</ul>
+<p>We never send your password or photos. Under OpenAI's API terms, this data is not used to train OpenAI's models, and OpenAI may keep it for up to 30 days to check for abuse before deleting it. You can turn off AI suggestions in chats at any time in <b>Me → AI suggestions in chats</b>.</p>
+
+<h3>Device permissions</h3>
+<ul>
+<li><b>Photos and camera</b>: only when you choose a profile photo.</li>
+<li><b>Calendar</b>: only when you tap "Add to calendar" on a plan. We add that one event and read nothing else.</li>
+</ul>
+
+<h3>Who we share data with</h3>
+<ul>
+<li><b>Supabase</b> hosts our database, login and file storage.</li>
+<li><b>OpenAI</b> creates AI answers, only after you turn AI on, as described above.</li>
+<li>The law: we may disclose data if we are legally required to.</li>
+</ul>
+<p>These providers process data only to run Wechats for us and must protect it at least as well as this policy does. We never sell or rent your data.</p>
+
+<h3>Keeping and deleting your data</h3>
+<p>We keep your account and messages until you delete your account. You can delete it at any time in <b>Me → Delete account</b>. This permanently removes your profile, photo, username and login. Messages you already sent stay in the other person's chat, as they would on any messenger, but are no longer linked to you and show as from "User". Copies in backups are removed within 30 days.</p>
+
+<h3>Children</h3>
+<p>Wechats is not meant for children under 13, and we don't knowingly collect data from them. If you think a child has an account, contact us and we will delete it.</p>
+
+<h3>Changes</h3>
+<p>If we change this policy, we will update the date at the top and tell you in the app if the change is important.</p>
+
+<h3>Contact</h3>
+<p>Questions about your privacy or your data: <a href="mailto:sultan@aun.ai">sultan@aun.ai</a></p>
+</section>
+
+<section id="terms">
+<h2>Terms of use</h2>
+<p class="lead">By creating a Wechats account you agree to these terms. They apply together with Apple's standard licence agreement for App Store apps.</p>
+
+<h3>Your account</h3>
+<ul>
+<li>You must be at least 13 years old.</li>
+<li>Keep your password safe. You are responsible for what happens on your account.</li>
+<li>Pick a username that doesn't pretend to be someone else.</li>
+</ul>
+
+<h3>No tolerance for abusive content</h3>
+<p>Wechats has zero tolerance for objectionable content and abusive users. You must not send or share:</p>
+<ul>
+<li>harassment, bullying, threats or hate speech;</li>
+<li>sexual content involving minors, or any sexual content sent without consent;</li>
+<li>violent or illegal content, spam or scams;</li>
+<li>anything that breaks the law or someone else's rights.</li>
+</ul>
+<p>You can <b>block</b> anyone from their chat or contact info, and <b>report</b> them. We review reports within 24 hours, remove content that breaks these terms, and ban the users who posted it.</p>
+
+<h3>Wechats AI</h3>
+<p>AI answers can be wrong. Check important details yourself before acting on them.</p>
+
+<h3>Ending your account</h3>
+<p>You can delete your account at any time. We may suspend or remove accounts that break these terms.</p>
+
+<h3>Disclaimer</h3>
+<p>Wechats is provided "as is". To the extent the law allows, Innova8 LLC is not liable for indirect losses arising from your use of the app.</p>
+
+<h3>Contact</h3>
+<p>Questions about these terms, or to report abuse: <a href="mailto:sultan@aun.ai">sultan@aun.ai</a></p>
+</section>
+
+<section id="support">
+<h2>Support</h2>
+<p class="lead">Questions, a bug, or something to report? Email us and we'll reply within two working days.</p>
+<p class="mail">sultan@aun.ai</p>
+<h3>Quick answers</h3>
+<ul>
+<li><b>How do people find me?</b> Share your @username from Me or Find people.</li>
+<li><b>How do I block or report someone?</b> Open the chat, tap their name, then Block or Report.</li>
+<li><b>How do I turn off AI?</b> Me → AI suggestions in chats.</li>
+<li><b>How do I delete my account?</b> Me → Delete account.</li>
+</ul>
+<p>Wechats is made by Innova8 LLC.</p>
+</section>
+</main>
+</body>
+</html>
